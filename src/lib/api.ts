@@ -8,7 +8,7 @@ export interface Artigo {
   coverImage?: string;
 }
 
-const API_URL ="https://crudcrud.com/api/0f3af287ebf1452ea4c28a385a13bc1a/artigos";
+const API_URL ="https://crudcrud.com/api/465af76bd87d4307bc369430f9e464a3/artigos";
 
 export async function fetchArtigos(): Promise<Artigo[]> {
   try {
