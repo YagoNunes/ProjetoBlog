@@ -7,8 +7,6 @@
   --radius: 16px;
   --transition: 0.25s ease;
 }
-
-/* MAIN */
 .main {
   padding: 30px;
   min-height: 100vh;
@@ -17,8 +15,6 @@
   flex-direction: column;
   align-items: center;
 }
-
-/* STORIES */
 .storiesWrapper {
   width: 100%;
   max-width: 900px;
@@ -28,11 +24,9 @@
   padding-bottom: 12px;
   justify-content: center;
 }
-
 .storyItem {
   text-align: center;
 }
-
 .storyCircle {
   width: 70px;
   height: 70px;
@@ -43,7 +37,6 @@
   align-items: center;
   justify-content: center;
 }
-
 .storyCircle::after {
   content: "";
   width: 100%;
@@ -51,12 +44,9 @@
   background: var(--white);
   border-radius: 50%;
 }
-
 .storyLabel {
   font-size: 0.75rem;
 }
-
-/* FEED */
 .feedGrid {
   width: 100%;
   max-width: 900px;
@@ -65,21 +55,16 @@
   gap: 22px;
   margin-top: 25px;
 }
-
 @media (min-width: 640px) {
   .feedGrid { grid-template-columns: repeat(2, 1fr); }
 }
-
 @media (min-width: 1024px) {
   .feedGrid { grid-template-columns: repeat(3, 1fr); }
 }
-
 .linkReset {
   text-decoration: none;
   color: inherit;
 }
-
-/* BOTÃO + (FAB) */
 .fab {
   position: fixed;
   bottom: 25px;
@@ -95,13 +80,10 @@
   box-shadow: var(--shadow);
   transition: var(--transition);
 }
-
 .fab:hover {
   transform: scale(1.1);
   background: #ff164f;
 }
-
-/* MODAL */
 .modalOverlay {
   position: fixed;
   inset: 0;
@@ -110,7 +92,6 @@
   align-items: center;
   justify-content: center;
 }
-
 .modalBox {
   background: var(--white);
   width: 90%;
@@ -122,14 +103,11 @@
   flex-direction: column;
   gap: 12px;
 }
-
 .modalTitle {
   font-size: 1.4rem;
   margin-bottom: 10px;
   text-align: center;
 }
-
-/* INPUTS */
 .input,
 .textarea {
   border: 1px solid #ddd;
@@ -137,7 +115,6 @@
   border-radius: var(--radius);
   font-size: 0.95rem;
 }
-
 .postButton {
   padding: 12px;
   background: var(--primary);
@@ -148,7 +125,6 @@
   cursor: pointer;
   transition: var(--transition);
 }
-
 .postButton:hover {
   background: #ff0f47;
 }

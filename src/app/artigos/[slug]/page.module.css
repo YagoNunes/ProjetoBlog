@@ -7,8 +7,6 @@
   --shadow: 0 6px 26px rgba(0,0,0,0.08);
   --transition: 0.25s ease;
 }
-
-/* ---------------- Main layout ---------------- */
 .main {
   min-height: 100vh;
   background: var(--bg);
@@ -17,8 +15,6 @@
   flex-direction: column;
   align-items: center;
 }
-
-/* ---------------- TopBar estilo Instagram ---------------- */
 .topBar {
   width: 100%;
   max-width: 760px;
@@ -29,27 +25,21 @@
   padding: 12px 5px;
   margin-bottom: 10px;
 }
-
 .backIcon {
   font-size: 1.7rem;
   cursor: pointer;
   transition: var(--transition);
 }
-
 .backIcon:hover {
   transform: translateX(-5px);
 }
-
 .topTitle {
   font-size: 1.1rem;
   font-weight: 600;
 }
-
 .placeholder {
   width: 28px;
 }
-
-/* ---------------- Imagem ---------------- */
 .imageWrapper {
   width: 100%;
   max-width: 760px;
@@ -59,7 +49,6 @@
   box-shadow: var(--shadow);
   animation: fadeIn 0.6s ease forwards;
 }
-
 .image {
   width: 70%;
   margin: 0 auto;
@@ -67,8 +56,6 @@
   display: block;
   object-fit: cover;
 }
-
-/* ---------------- Título ---------------- */
 .title {
   font-size: 2.1rem;
   font-weight: 700;
@@ -78,8 +65,6 @@
   margin-bottom: 10px;
   animation: fadeUp 0.7s ease forwards;
 }
-
-/* ---------------- Meta ---------------- */
 .meta {
   color: var(--muted);
   font-size: 1rem;
@@ -87,8 +72,6 @@
   margin-bottom: 25px;
   animation: fadeUp 0.75s ease forwards;
 }
-
-/* ---------------- Conteúdo ---------------- */
 .content {
   max-width: 760px;
   width: 100%;
@@ -101,15 +84,11 @@
   box-shadow: var(--shadow);
   animation: fadeUp 0.8s ease forwards;
 }
-
-/* Imagens dentro do conteúdo */
 .content img {
   width: 100%;
   border-radius: 12px;
   margin: 20px 0;
 }
-
-/* ---------------- Botão flutuante (voltar) ---------------- */
 .fabBack {
   position: fixed;
   bottom: 28px;
@@ -131,12 +110,9 @@
 
   transition: var(--transition);
 }
-
 .fabBack:hover {
   transform: scale(1.12) translateY(-3px);
 }
-
-/* ---------------- Animações ---------------- */
 @keyframes fadeUp {
   from {
     opacity: 0;
@@ -147,7 +123,6 @@
     transform: translateY(0);
   }
 }
-
 @keyframes fadeIn {
   from { opacity: 0; }
   to   { opacity: 1; }
